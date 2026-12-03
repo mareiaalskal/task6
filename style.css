@@ -1,0 +1,235 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --background: #f5efe6;
+  --primary: #d98ca3;
+  --primary-dark: #c4758e;
+  --secondary: #68432f;
+  --accent: #f0dce2;
+  --text: #493326;
+  --white: #fffaf4;
+  --success: #648c79;
+
+  --shadow: 0 10px 30px rgba(104, 67, 47, 0.1);
+  --shadow-hover: 0 14px 35px rgba(104, 67, 47, 0.16);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing-lg: 30px;
+
+  --transition: 0.3s ease;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  transition: background-color var(--transition);
+}
+
+h1 {
+  font-size: 36px;
+  color: var(--secondary);
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+body > p {
+  color: #947b6d;
+  font-size: 16px;
+  text-align: center;
+}
+
+section {
+  background-color: var(--white);
+  width: 100%;
+  max-width: 750px;
+  padding: 40px;
+  margin-top: 20px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+h2 {
+  color: var(--secondary);
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+button {
+  border: none;
+  padding: 14px 24px;
+  margin: 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+#changeColor {
+  background-color: var(--secondary);
+}
+
+#changeColor:hover {
+  background-color: #503222;
+}
+
+#showMessage {
+  background-color: var(--primary);
+}
+
+#counter {
+  background-color: var(--success);
+}
+
+#counter:hover {
+  background-color: #4e7563;
+}
+
+#messageOutput {
+  margin-top: 25px;
+  min-height: 25px;
+  color: var(--secondary);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Input Section */
+
+.input-section label {
+  display: block;
+  text-align: left;
+  margin-bottom: 12px;
+  font-weight: bold;
+  color: var(--secondary);
+}
+
+#textInput {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background-color: var(--background);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: var(--transition);
+}
+
+#textInput:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(217, 140, 163, 0.15);
+}
+
+.input-result {
+  background-color: var(--background);
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: var(--radius-md);
+  text-align: left;
+  min-height: 110px;
+}
+
+.input-result h3 {
+  color: var(--secondary);
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+#liveText {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.character-count {
+  margin-top: 20px;
+  color: var(--secondary);
+  font-weight: bold;
+}
+
+#charCount {
+  color: var(--primary-dark);
+}
+
+/* Mouse Events */
+
+#mouseBox {
+  background-color: var(--background);
+  border: 2px dashed var(--primary);
+  border-radius: var(--radius-md);
+  padding: 40px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+#mouseBox h3 {
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+#mouseBox p {
+  color: #947b6d;
+  font-size: 14px;
+}
+
+/* Keyboard Events */
+
+.keyboard-section > p:first-of-type {
+  color: #947b6d;
+  margin-bottom: 20px;
+}
+
+.key-display {
+  background-color: var(--background);
+  border: 2px dashed var(--primary);
+  border-radius: var(--radius-md);
+  padding: 30px;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pressedKey {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--primary-dark);
+  overflow-wrap: anywhere;
+}
+
+.key-info {
+  color: #947b6d;
+  font-size: 13px;
+  margin-top: 15px;
+}

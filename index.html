@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Event Playground</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Interactive Event Playground</h1>
+    <p>Practice JavaScript DOM Events</p>
+
+    <section>
+      <h2>Buttons Events</h2>
+
+      <button id="changeColor">Change Color</button>
+
+      <button id="showMessage">Show Message</button>
+
+      <button id="counter">Counter: <span id="counterValue">0</span></button>
+
+      <p id="messageOutput"></p>
+    </section>
+
+    <section class="input-section">
+      <h2>Input Events</h2>
+
+      <label for="textInput">Enter Your Text</label>
+
+      <input
+        type="text"
+        id="textInput"
+        placeholder="Start typing something..."
+      />
+
+      <div class="input-result">
+        <h3>Live Preview</h3>
+        <p id="liveText">Your text will appear here...</p>
+      </div>
+
+      <p class="character-count">Characters: <span id="charCount">0</span></p>
+    </section>
+
+    <section class="mouse-section">
+      <h2>Mouse Events</h2>
+
+      <div id="mouseBox">
+        <h3>Hover Over Me!</h3>
+        <p>Move your mouse or click me</p>
+      </div>
+    </section>
+
+    <section class="keyboard-section">
+      <h2>Keyboard Events</h2>
+
+      <p>Press any key on your keyboard</p>
+
+      <div class="key-display">
+        <span id="pressedKey">Waiting...</span>
+      </div>
+
+      <p class="key-info">Last pressed key</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
